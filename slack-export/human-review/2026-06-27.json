@@ -1,0 +1,16 @@
+[
+  {
+    "client_msg_id": "msg-1782526000",
+    "type": "message",
+    "text": "Reviewed PRs #1-3. Backend implementation looks solid:\n- [x] Multi-tenant structure with organization_id\n- [x] Role-based access control\n- [x] Sanctum authentication working\n- [x] Ticket API endpoints functional\n- [x] Database seeded with demo data\n\nMerged all PRs to main. Sprint 01 complete!",
+    "user": "U01RAGHAV",
+    "ts": "1782526000.000100"
+  },
+  {
+    "client_msg_id": "msg-1782537000",
+    "type": "message",
+    "text": "Reviewed PRs #4-7. Frontend looks polished:\n- [x] Modern, responsive UI\n- [x] Authentication flow working\n- [x] Dashboard with filtering and search\n- [x] Theme toggle functional\n- [x] Integration with backend API working\n- [x] CSRF issues resolved\n\nMerged all PRs. Application is now fully functional!",
+    "user": "U01RAGHAV",
+    "ts": "1782537000.000100"
+  }
+]

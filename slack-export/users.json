@@ -1,0 +1,59 @@
+[
+  {
+    "id": "U01RAGHAV",
+    "name": "raghav",
+    "real_name": "Raghav Mishra",
+    "tz": "Asia/Kolkata",
+    "profile": {
+      "title": "Human Developer",
+      "real_name": "Raghav Mishra",
+      "display_name": "raghav",
+      "email": "raghav.mishra@nmg.com"
+    },
+    "is_admin": true,
+    "is_owner": true,
+    "is_bot": false
+  },
+  {
+    "id": "U02HERMES",
+    "name": "hermes",
+    "real_name": "Hermes (Planning Agent)",
+    "tz": "UTC",
+    "profile": {
+      "title": "Planning Agent (deepseek-v4-pro)",
+      "real_name": "Hermes",
+      "display_name": "Hermes"
+    },
+    "is_admin": false,
+    "is_owner": false,
+    "is_bot": true
+  },
+  {
+    "id": "U03CLAW",
+    "name": "openclaw",
+    "real_name": "OpenClaw (Coding Agent)",
+    "tz": "UTC",
+    "profile": {
+      "title": "Coding Agent (glm-5.1)",
+      "real_name": "OpenClaw",
+      "display_name": "OpenClaw"
+    },
+    "is_admin": false,
+    "is_owner": false,
+    "is_bot": true
+  },
+  {
+    "id": "U04SYSTEM",
+    "name": "system",
+    "real_name": "System Integration Logger",
+    "tz": "UTC",
+    "profile": {
+      "title": "System Logger",
+      "real_name": "System Logger",
+      "display_name": "System"
+    },
+    "is_admin": false,
+    "is_owner": false,
+    "is_bot": true
+  }
+]

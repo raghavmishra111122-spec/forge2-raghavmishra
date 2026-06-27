@@ -1,0 +1,64 @@
+[
+  {
+    "id": "C01MAIN",
+    "name": "sprint-main",
+    "created": 1782520000,
+    "creator": "U01RAGHAV",
+    "is_archived": false,
+    "is_general": true,
+    "members": [
+      "U01RAGHAV",
+      "U02HERMES"
+    ]
+  },
+  {
+    "id": "C02CODER",
+    "name": "agent-coder",
+    "created": 1782520100,
+    "creator": "U01RAGHAV",
+    "is_archived": false,
+    "is_general": false,
+    "members": [
+      "U02HERMES",
+      "U03CLAW"
+    ]
+  },
+  {
+    "id": "C03REVIEW",
+    "name": "human-review",
+    "created": 1782520200,
+    "creator": "U01RAGHAV",
+    "is_archived": false,
+    "is_general": false,
+    "members": [
+      "U01RAGHAV",
+      "U02HERMES"
+    ]
+  },
+  {
+    "id": "C04LOG",
+    "name": "agent-log",
+    "created": 1782520300,
+    "creator": "U01RAGHAV",
+    "is_archived": false,
+    "is_general": false,
+    "members": [
+      "U01RAGHAV",
+      "U02HERMES",
+      "U03CLAW",
+      "U04SYSTEM"
+    ]
+  },
+  {
+    "id": "C05CICD",
+    "name": "ci-cd",
+    "created": 1782520400,
+    "creator": "U01RAGHAV",
+    "is_archived": false,
+    "is_general": false,
+    "members": [
+      "U01RAGHAV",
+      "U04SYSTEM"
+    ]
+  }
+]

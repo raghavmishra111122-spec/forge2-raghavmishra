@@ -1,0 +1,24 @@
+{
+  "_comment": "OpenClaw (coder) -- EastRouter config. Secrets REDACTED on purpose.",
+  "model": { "base_url": "https://api.eastrouter.com/v1", "api_key": "${EASTROUTER_API_KEY}", "model": "z-ai/glm-5.1" },
+  "channels": {
+    "slack": {
+      "enabled": true,
+      "appToken": { "source": "env", "id": "SLACK_APP_TOKEN" },
+      "botToken": { "source": "env", "id": "SLACK_BOT_TOKEN" },
+      "channels": ["#agent-coder", "#agent-log", "#ci-cd", "#human-review"]
+    }
+  },
+  "workflow": {
+    "report_format": "structured",
+    "include_tests": true,
+    "include_documentation": true,
+    "require_review": true,
+    "review_agent": "Hermes"
+  },
+  "stack": {
+    "backend": "Laravel 11, PHP 8.2, MySQL 8, Sanctum",
+    "frontend": "React 19, Vite, Tailwind CSS",
+    "architecture": "multi-tenant SaaS"
+  }
+}

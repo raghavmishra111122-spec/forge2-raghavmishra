@@ -1,0 +1,58 @@
+[
+  {
+    "client_msg_id": "msg-1782523200",
+    "type": "message",
+    "text": "[CI/CD] Workflow triggered by commit 'Implement backend core structure' (PR #1).",
+    "user": "U04SYSTEM",
+    "ts": "1782523200.000100"
+  },
+  {
+    "client_msg_id": "msg-1782523500",
+    "type": "message",
+    "text": "[CI/CD] Workflow SUCCESS: backend-build: PASS, backend-test: PASS (1 tests, 0 failures).",
+    "user": "U04SYSTEM",
+    "ts": "1782523500.000100"
+  },
+  {
+    "client_msg_id": "msg-1782526100",
+    "type": "message",
+    "text": "[CI/CD] Workflow triggered by merge PR #1, #2, #3.",
+    "user": "U04SYSTEM",
+    "ts": "1782526100.000100"
+  },
+  {
+    "client_msg_id": "msg-1782526400",
+    "type": "message",
+    "text": "[CI/CD] Workflow SUCCESS: Build pass.",
+    "user": "U04SYSTEM",
+    "ts": "1782526400.000100"
+  },
+  {
+    "client_msg_id": "msg-1782533200",
+    "type": "message",
+    "text": "[CI/CD] Workflow triggered by commit 'React shell implementation' (PR #4).",
+    "user": "U04SYSTEM",
+    "ts": "1782533200.000100"
+  },
+  {
+    "client_msg_id": "msg-1782533600",
+    "type": "message",
+    "text": "[CI/CD] Workflow SUCCESS: lint: PASS, frontend-build: PASS.",
+    "user": "U04SYSTEM",
+    "ts": "1782533600.000100"
+  },
+  {
+    "client_msg_id": "msg-1782537100",
+    "type": "message",
+    "text": "[CI/CD] Workflow triggered by merge PR #4-7.",
+    "user": "U04SYSTEM",
+    "ts": "1782537100.000100"
+  },
+  {
+    "client_msg_id": "msg-1782537500",
+    "type": "message",
+    "text": "[CI/CD] Workflow SUCCESS: Production bundle complete.",
+    "user": "U04SYSTEM",
+    "ts": "1782537500.000100"
+  }
+]
